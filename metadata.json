@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Translator",
+  "description": "Translate video content into multiple languages using Gemini AI. Upload a video and get instant transcription and translation.",
+  "requestFramePermissions": []
+}
